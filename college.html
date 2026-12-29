@@ -1,0 +1,389 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAV College</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #f5f7fa;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background: #092c4c;
+            color: white;
+            padding: 18px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #ffcc33;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #ffcc33;
+        }
+
+        /* Hero */
+        .hero {
+            height: 550px;
+            background:
+                linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.65)),
+                url("https://images.unsplash.com/photo-1562774053-701939374585?w=1600");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 19px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            background: #ffcc33;
+            color: #092c4c;
+            padding: 13px 28px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            background: white;
+        }
+
+        /* General Sections */
+        section {
+            padding: 65px 8%;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 32px;
+            color: #092c4c;
+            margin-bottom: 35px;
+        }
+
+        /* About */
+        .about {
+            background: white;
+        }
+
+        .about p {
+            max-width: 850px;
+            margin: auto;
+            line-height: 1.8;
+            font-size: 17px;
+        }
+
+        /* Courses */
+        .courses {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .course-card {
+            background: white;
+            padding: 30px 20px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px #ddd;
+            transition: .3s;
+        }
+
+        .course-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .course-card h3 {
+            color: #092c4c;
+            margin-bottom: 15px;
+        }
+
+        .course-card p {
+            line-height: 1.6;
+        }
+
+        /* Facilities */
+        .facilities {
+            background: white;
+        }
+
+        .facility-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .facility {
+            background: #f0f4f8;
+            padding: 25px;
+            border-radius: 8px;
+        }
+
+        .facility h3 {
+            color: #092c4c;
+            margin-bottom: 10px;
+        }
+
+        /* Admission */
+        .admission {
+            background: #092c4c;
+            color: white;
+        }
+
+        .admission h2 {
+            margin-bottom: 20px;
+        }
+
+        .admission p {
+            margin-bottom: 25px;
+        }
+
+        /* Contact */
+        .contact-form {
+            max-width: 550px;
+            margin: auto;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 14px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 15px;
+        }
+
+        .contact-form button {
+            background: #092c4c;
+            color: white;
+            border: none;
+            padding: 14px 30px;
+            cursor: pointer;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        .contact-form button:hover {
+            background: #ffcc33;
+            color: #092c4c;
+        }
+
+        /* Footer */
+        footer {
+            background: #061e34;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        footer p {
+            margin: 8px;
+        }
+
+        /* Responsive */
+        @media(max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">Bright Future College</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#courses">Courses</a>
+            <a href="#facilities">Facilities</a>
+            <a href="#admission">Admission</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <div class="hero" id="home">
+        <div>
+            <h1>Welcome to Bright Future College</h1>
+            <p>Learn Today, Lead Tomorrow. Build Your Successful Future With Us.</p>
+            <a href="#admission" class="btn">Apply Now</a>
+        </div>
+    </div>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <h2 class="section-title">About Our College</h2>
+        <p>
+            Bright Future College is dedicated to providing quality education
+            and creating future leaders. Our college offers excellent academic
+            programs, experienced teachers, modern classrooms, and a friendly
+            learning environment. We believe in developing knowledge, skills,
+            creativity, and confidence among students.
+        </p>
+    </section>
+
+    <!-- Courses -->
+    <section id="courses">
+        <h2 class="section-title">Our Courses</h2>
+
+        <div class="courses">
+
+            <div class="course-card">
+                <h3>Computer Science</h3>
+                <p>Learn programming, software development, networking,
+                and modern technology.</p>
+            </div>
+
+            <div class="course-card">
+                <h3>Business Studies</h3>
+                <p>Develop management, accounting, leadership,
+                and entrepreneurship skills.</p>
+            </div>
+
+            <div class="course-card">
+                <h3>Science</h3>
+                <p>Explore physics, chemistry, biology,
+                and scientific research.</p>
+            </div>
+
+            <div class="course-card">
+                <h3>Humanities</h3>
+                <p>Study society, culture, communication,
+                history, and human behavior.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Facilities -->
+    <section class="facilities" id="facilities">
+        <h2 class="section-title">Our Facilities</h2>
+
+        <div class="facility-grid">
+
+            <div class="facility">
+                <h3>📚 Library</h3>
+                <p>A peaceful place with books and learning resources.</p>
+            </div>
+
+            <div class="facility">
+                <h3>💻 Computer Lab</h3>
+                <p>Modern computers and practical learning facilities.</p>
+            </div>
+
+            <div class="facility">
+                <h3>🔬 Science Lab</h3>
+                <p>Well-equipped laboratories for practical education.</p>
+            </div>
+
+            <div class="facility">
+                <h3>⚽ Sports</h3>
+                <p>Sports and extracurricular activities for students.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Admission -->
+    <section class="admission" id="admission">
+        <h2>Admissions Open!</h2>
+        <p>Start your educational journey with Bright Future College.</p>
+        <a href="#contact" class="btn">Contact Us Today</a>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2 class="section-title">Contact Us</h2>
+
+        <form class="contact-form" id="contactForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <input type="text" placeholder="Your Phone Number">
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p><strong>Dav college</strong></p>
+        <p>Email: info@davcollege.edu</p>
+        <p>Phone: +977-9800000000</p>
+        <p>Address: lalitpur, Nepal</p>
+        <p>© 2026 DAV College. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        document.getElementById("contactForm").addEventListener(
+            "submit", function(event) {
+                event.preventDefault();
+                alert("Thank you! Your message has been received.");
+                this.reset();
+            }
+        );
+    </script>
+
+</body>
+</html>
